@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./assets/images/logo.png" type="image/png">
+  <!-- style -->
+  <link rel="stylesheet" href="./index.css">
+  <!-- script -->
+  <script src="./index.js" type="module" defer></script>
+  <!-- page title -->
+  <title>IMI Games Signature Generator</title>
+</head>
+<body>
+  <div class="title">
+    <div class="title-logo"></div>
+    <div class="title-text">
+      IMI Games Signature Generator
+    </div>
+  </div>
+  <div class="content">
+    <div class="inputs">
+      <fieldset>
+        <legend>
+          Personal Details
+        </legend>
+        <div class="controls">
+          <input type="text" id="name-input" placeholder="Name">
+          <input type="text" id="title-input" placeholder="Job Title">
+          <input type="text" id="email-input" placeholder="Email">
+          <input type="text" id="mobile-input" placeholder="Mobile">
+          <button>
+            Copy Signature
+          </button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>
+          Social Links (Optional)
+        </legend>
+        <div class="hint">
+          Only add the handle/number/email
+        </div>
+        <div class="controls">
+          <input type="text" id="github-input" placeholder="GitHub">
+          <input type="text" id="google-input" placeholder="Google">
+          <input type="text" id="whatsapp-input" placeholder="WhatsApp">
+          <input type="text" id="facebook-input" placeholder="Facebook">
+          <input type="text" id="linkedin-input" placeholder="LinkedIn">
+          <input type="text" id="instagram-input" placeholder="Instagram">
+          <input type="text" id="x-input" placeholder="X">
+        </div>
+      </fieldset>
+    </div>
+    <div class="output">
+      <div id="output">
+        <div class="loading">
+          Loading Signature Preview...
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    © IMI Games 2025 All rights reserved
+  </div>
+</body>
+</html>
